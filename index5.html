@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>Cadastro de Músicas</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="img/icone.png">
+    </head>
+    <body class="músicas">
+        <div id="header">
+            <li>
+                <a href="index.html">livros</a>
+                <a href="index2.html">pacientes</a>
+                <a href="index3.html">alunos</a>
+                <a href="index4.html">produtos</a>
+                <a href="index5.html"> músicas</a>
+            </li>
+        </div><br>
+        <form>
+            <!--Livros-->
+            <label for="livros">Nome da música:</label>
+            <input type="text"  id="livros" name="livros" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Digite aqui:"><br>
+
+            <label for="pacientes">Álbum:</label>  
+            <input type="text" id="pacientes" name="pacientes" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Digite aqui:"><br>
+
+            <label for="alunos">Artista/Grupo:</label>  
+            <input type="text" id="alunos" name="alunos" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Digite aqui:"><br>
+
+            <label for="produtos">Duração:</label>  
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^([0-9]{1,2}:)?[0-5][0-9]:[0-5][0-9]$" placeholder="Ex: 03:45"><br>
+
+             <label for="produtos">Gênero:</label>  
+            <input type="text" id="produtos" name="produtos" required="required" pattern="[\s\S]*" placeholder="Ex: Pop"><br>
+   
+             <label for="produtos">Produtora:</label>  
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Digite aqui:"><br>
+
+             <label for="produtos">Idioma:</label>  
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^[a-zA-ZáàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Digite aqui:"><br>
+
+            <input name="enviar_func" type="submit" value="Enviar" onclick="validar()"><br>
+            <input type="reset" value="Limpar">
+
+            <!--LEMBRETE IMPORTANTE: TAG QUE VALIDA E TE FAZ DIGITAR CERTO- pattern="" 
+            TAG QUE TORNA O CAMPO OBRIGATÓRIO- required="required"-->
+        </form><br>
+        <div id="footer">
+            <p align="center">Daniel Marroni 2026 - &copyTodos os direitos reservados </p>
+        </div>      
+    </body>
+</html>

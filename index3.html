@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>Cadastro de Alunos</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="img/icone.png">
+    </head>
+    <body class="alunos">
+        <div id="header">
+            <li>
+                <a href="index.html">livros</a>
+                <a href="index2.html">pacientes</a>
+                <a href="index3.html">alunos</a>
+                <a href="index4.html">produtos</a>  
+                <a href="index5.html"> músicas</a>
+            </li>
+        </div><br>
+        <form>
+            <!--Livros-->
+            <label for="livros">Nome do aluno:</label>
+            <input type="text"  id="livros" name="livros" required="required" pattern="^[a-zA-ZáàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Ex: João da Silva"><br>
+
+            <label for="pacientes">Escola:</label>  
+            <input type="text" id="pacientes" name="pacientes" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Ex: Escola Municipal Castro Alves"><br>
+
+            <label for="alunos">Série:</label>  
+            <input type="text" id="alunos" name="alunos" required="required" pattern="^[a-zA-Z0-9$ ]+$" placeholder="Ex: 5º Ano"><br>
+
+            <label for="produtos">Data de nascimento:</label>  
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^(0[1-9]|[12][0-9]|3[01])\/(0[1-9]|1[0-2])\/\d{4}$" placeholder="Ex: 01/01/2000"><br>
+
+            <label for="músicas">Idade:</label>
+            <input type="text" id="produtos" name="produtos" required="required" min="1" pattern="^[0-9]+$" placeholder="Ex: 25"><br>
+
+            <label for="músicas">Telefone:</label>
+            <input type="text" id="produtos" name="produtos" required="required"  pattern="^\([0-9]{2}\)\s?[0-9]{4,5}-[0-9]{4}$" placeholder="Ex: (11) 98765-4321"><br>
+
+            <label for="músicas">E-mail:</label>
+            <input type="text" id="produtos" name="produtos" required="required"  pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" placeholder="Ex: joaosilva@email.com"><br>
+   
+            <input name="enviar_func" type="submit" value="Enviar" onclick="validar()"><br>
+
+            <input type="reset" value="Limpar"><br>
+
+            <!--LEMBRETE IMPORTANTE: TAG QUE VALIDA E TE FAZ DIGITAR CERTO- pattern="" 
+            TAG QUE TORNA O CAMPO OBRIGATÓRIO- required="required"-->
+        </form><br>
+        <div id="footer">
+            <p align="center">Daniel Marroni 2026 - &copyTodos os direitos reservados </p>
+        </div>      
+    </body>
+</html>

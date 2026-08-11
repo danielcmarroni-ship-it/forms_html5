@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scrollbar-color: rgba(214, 217, 218, 0.103) /*a segunda tem que ser mais escura */ rgba(119, 127, 129, 0.253);
+    /* Define a cor do polegar e do trilho da barra de rolagem */
+
+    scrollbar-width: auto; /* Define a largura da barra de rolagem || Opções: auto, thin */
+    box-shadow: 0 4px 20px rgba(46, 39, 61, 0.432);
+    backdrop-filter: blur(8px);                  /* Efeito de vidro fosco */
+    -webkit-backdrop-filter: blur(8px);          /* Suporte para Safari */
+} 
+
+body {
+    font-family: serif;
+    color: #312f31f8;            
+    line-height: 1.6;
+    font-size: 18px;
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Classes específicas para o fundo de cada página */
+body.livros {
+  background-image: url('img/livross2.jpg');
+}
+
+body.pacientes {
+  background-image: url('img/pacientes.jpg');
+}
+
+body.alunos {
+  background-image: url('img/alunos.jpg');
+}
+
+body.produtos {
+  background-image: url('img/produtos3.jpg');
+}
+body.músicas {
+  background-image: url('img/musicas.jpg');
+}
+
+#header {
+    background-color: rgba(214, 217, 218, 0.103); /* Fundo transparente uniforme */
+    height: 80px;
+    padding: 20px 25px;
+    box-shadow: 0 4px 20px rgba(21, 18, 27, 0.466);
+    backdrop-filter: blur(8px);                  /* Efeito de vidro fosco */
+    -webkit-backdrop-filter: blur(8px);          /* Suporte para Safari */
+    position: sticky;  /* Fixa o header no topo */
+    top: 0;
+    z-index: 1000;
+}
+
+#header li {
+    list-style: none;
+    display: flex;             /* Deixa os links lado a lado */
+    align-items: center;       /* Centraliza os links verticalmente */
+    justify-content: flex-start; /* Alinha os links à esquerda */
+    gap: 30px;                 /* Espaço de 30px entre cada link */
+    
+    /* REMOVIDO: background-color, backdrop-filter e position/top redundantes */
+}
+
+/* Estiliza os links (a) que estão dentro do #header */
+#header li a {
+    color:  #666466f8; 
+    text-decoration: none;
+    font-size: 22px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.2s ease;
+    display: inline-block;     /* Ajustado para aceitar animações de tamanho se quiser */
+}
+
+/* Efeito ao passar o mouse por cima do link */
+#header li a:hover {
+    color: #353335f8;
+    transform: translateY(-2px); /* Leve efeito de subir o link ao passar o mouse */
+}
+
+form {
+    background-color: rgba(118, 124, 126, 0.11); /* Fundo transparente uniforme */    
+    backdrop-filter: blur(8px);                  /* Efeito de vidro fosco */
+    -webkit-backdrop-filter: blur(8px);          /* Suporte para Safari */                                                                                                                         
+    width: 28%;  
+    display: flex;
+    flex-direction: column;  /* Organiza os elementos em coluna */
+    align-items: center;    /* Centraliza os elementos dentro do form */
+    margin: 0 auto;
+    padding: 20px 25px;
+    border-radius: 80px;
+    box-shadow: rgba(21, 18, 27, 0.466) 0px 4px 20px;
+}
+
+form:hover {
+    background-color: rgba(97, 98, 99, 0.192);
+    transition: background-color 0.3s ease; /* Anima a cor */
+    transform: scale(1.05);
+    transition: transform 0.8s ease; /* Anima o tamanho */
+}
+  
+form label {
+    font-size: 22px;
+}
+
+form input, form textarea {
+    padding: 6px;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 300px;
+}
+
+form textarea {
+    padding: 8px;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: vertical;    /* Permite aumentar só para baixo */
+    min-height: 80px;    /* Altura mínima inicial */
+    max-height: 200px;   /* Altura MÁXIMA que ela pode atingir */
+    width: 300px;
+}
+
+input[type="submit"], input[type="reset"] {
+    background-color: rgba(30, 34, 36, 0.158);
+    color: #1d1b25;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Anima a cor e o tamanho */
+    /* --- TAMANHO DOS BOTÕES --- */
+    width: 200px;  /* Largura do botão */
+    height: 45px;  /* Altura do botão */
+    font-size: 16px; /* Tamanho do texto interno */
+    border-radius: 10px; /* Opcional: bordas levemente arredondadas */
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover {
+    background-color: rgba(12, 14, 15, 0.445);
+    transform: scale(1.1);
+}
+
+#footer {
+    background-color: rgba(214, 217, 218, 0.103); /* Fundo transparente uniforme */
+    height: 80px;
+    padding: 20px 25px;
+    /* SOMBRA PARA CIMA: O -4px faz a sombra subir */
+    box-shadow: rgba(21, 18, 27, 0.466) 0px -4px 20px; 
+    backdrop-filter: blur(2.5px);                  /* Efeito de vidro fosco */
+    -webkit-backdrop-filter: blur(8px);          /* Suporte para Safari */
+    top: 0;
+    z-index: 1000;
+}
+
+#footer p {
+    text-align: center;
+    font-size: 22px;
+    font-family: Georgia, serif;
+
+}
+
+#footer p:hover {
+    color: #0f0e0ff1;
+    transition: color 0.3s ease; /* Anima a cor */
+    transform: scale(1.1);
+    transition: transform 0.8s ease; /* Anima o tamanho */
+}
+ 
+

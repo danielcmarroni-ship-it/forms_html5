@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>Cadastro de Produtos</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="img/icone.png">
+    </head>
+    <body class="produtos">
+        <div id="header">
+            <li>
+                <a href="index.html">livros</a>
+                <a href="index2.html">pacientes</a>
+                <a href="index3.html">alunos</a>
+                <a href="index4.html">produtos</a>  
+                <a href="index5.html"> músicas</a>
+            </li>
+        </div><br>
+        <form>
+            <!--Livros-->
+            <label for="livros">Marca:</label>
+            <input type="text"  id="livros" name="livros" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Ex: Pura Vida Cosméticos"><br>
+
+            <label for="pacientes">Tipo:</label>  
+            <input type="text" id="pacientes" name="pacientes" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Ex: Maquiagem"><br>
+
+            <label for="alunos">Data de fabricação:</label>  
+            <input type="text" id="alunos" name="alunos" required="required" pattern="^(0[1-9]|[12][0-9]|3[01])\/(0[1-9]|1[0-2])\/\d{4}$" placeholder="Ex: 01/01/2020"><br>
+
+            <label for="produtos">Data de validade:</label>  
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^(0[1-9]|[12][0-9]|3[01])\/(0[1-9]|1[0-2])\/\d{4}$" placeholder="Ex: 01/01/2023"><br>
+
+            <label for="músicas">Descrição:</label>
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Ex: Um produto com tal finalidade..."><br>
+
+            <label for="músicas">Material da embalagem:</label>
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^[a-zA-Z0-9$áàâãéèêíïóôõöúçñÁÀÂÃÉÈÊÍÏÓÔÕÖÚÇÑ ]+$" placeholder="Ex: Plástico"><br>
+
+            <label for="músicas">Preço:</label>
+            <input type="text" id="produtos" name="produtos" required="required" pattern="^\$?\s?\d+([.,]\d{1,2})?$" placeholder="Ex: R$ 19,90"><br>
+   
+            <input name="enviar_func" type="submit" value="Enviar" onclick="validar()"><br>
+
+            <input type="reset" value="Limpar"><br>
+
+            <!--LEMBRETE IMPORTANTE: TAG QUE VALIDA E TE FAZ DIGITAR CERTO- pattern="" 
+            TAG QUE TORNA O CAMPO OBRIGATÓRIO- required="required"-->
+        </form><br>
+        <div id="footer">
+            <p align="center">Daniel Marroni 2026 - &copyTodos os direitos reservados </p>
+        </div>      
+    </body>
+</html>
